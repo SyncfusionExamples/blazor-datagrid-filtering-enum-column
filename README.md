@@ -49,13 +49,6 @@ dotnet run
 
 Open the URL displayed in the terminal after the application starts.
 
-## Project Structure
-
-* `Components/Pages/` — contains the Blazor page (`DataGridFeatures.razor`) that hosts the Syncfusion DataGrid and enum filter implementation.
-* `Components/Layout/` — contains the shared layout and navigation components.
-* `wwwroot/` — contains static assets required by the sample.
-* `Program.cs` — registers Syncfusion Blazor services and configures application startup.
-
 ## References
 
 **Documentation**:

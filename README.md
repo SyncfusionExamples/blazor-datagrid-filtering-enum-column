@@ -17,41 +17,55 @@ This sample demonstrates how to filter an ENUM-type column in the Syncfusion [Bl
 
 ## Prerequisites
 
-- Visual Studio 2022 or Visual Studio Code
-- .NET SDK compatible with the project's target framework
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
-## How to Run the Project
+## How to run the project
 
-**Visual Studio 2022**
+**Visual Studio 2026**:
 
-1. Clone or download the repository.
-2. Open the solution file `Grid-EnumColumnFilter.sln`.
-3. Restore all NuGet packages.
-4. Set the `Grid-EnumColumnFilter` project as the startup project if required.
-5. Build the solution.
-6. Run the application using `Ctrl+F5`.
+* Clone or download this repository.
+* Open the project (`Grid-EnumColumnFilter.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
 
-**Visual Studio Code**
+**Visual Studio Code**:
 
-1. Open the repository folder in Visual Studio Code.
-2. Open the integrated terminal.
-3. Navigate to the project directory.
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the `Grid-EnumColumnFilter.csproj` file is located.
+* Restore the project dependencies:
 
 ```bash
 dotnet restore
+```
+
+* Run the application:
+
+```bash
 dotnet run
 ```
 
-4. Open the local URL displayed in the terminal after the application starts.
+Open the URL displayed in the terminal after the application starts.
 
 ## Project Structure
 
-- `Pages/` — contains the Blazor page that hosts the Syncfusion DataGrid and enum filter implementation.
-- `Data/` — contains the sample data source and enum definitions used by the grid.
-- `Shared/` — contains shared Blazor layout and application components.
-- `wwwroot/` — contains static assets required by the sample.
-- `Program.cs` — registers Syncfusion Blazor services and configures application startup.
-- `Grid-EnumColumnFilter.sln` — Visual Studio solution file used to build and run the sample.
+* `Components/Pages/` — contains the Blazor page (`DataGridFeatures.razor`) that hosts the Syncfusion DataGrid and enum filter implementation.
+* `Components/Layout/` — contains the shared layout and navigation components.
+* `wwwroot/` — contains static assets required by the sample.
+* `Program.cs` — registers Syncfusion Blazor services and configures application startup.
+
+## References
+
+**Documentation**:
+
+* https://help.syncfusion.com/grid-sdk/blazor/data-grid/getting-started-with-server-app
+* https://help.syncfusion.com/grid-sdk/blazor/data-grid/filtering#filter-enum-column
+
+**Live example**:
+
+* https://blazor.syncfusion.com/demos/datagrid/filtering?theme=fluent2
 
 ## Support and Feedback
 
